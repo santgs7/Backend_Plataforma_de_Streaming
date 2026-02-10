@@ -6,6 +6,11 @@ class Pelicula:
         self.año_estreno = año_estreno
 
     def imprimir_data(self):
+        """
+        Docstring for imprimir_data
+
+        :param self: Description
+        """
         print(f"El titulo de la pelicula es: ", self.titulo)
         print(f"El genero de la pelicula es: ", self.genero)
         print(f"El director de la pelicula es: ", self.director)
